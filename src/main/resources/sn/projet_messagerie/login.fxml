@@ -6,21 +6,22 @@
 <?import javafx.scene.control.PasswordField?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.text.Font?>
+<?import javafx.scene.layout.StackPane?>
 
-
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="400.0" style="-fx-background-color: white; -fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10,0,0,2);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="400.0" style="-fx-background-color: linear-gradient(to bottom, #e3f2fd, #ffffff); -fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10,0,0,2);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Label layoutX="125.0" layoutY="30.0" style="-fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: #1a1a1a;" text="Connexion">
-         <font>
-            <Font name="System Bold" size="25.0" />
-         </font>
-      </Label>
-      <Label layoutX="28.0" layoutY="124.0" text="Identifiant" />
-      <TextField layoutX="110.0" layoutY="119.0" prefHeight="26.0" prefWidth="150.0" style="-fx-background-radius: 8;" />
-      <Label layoutX="19.0" layoutY="238.0" text="Mot de passe" />
-      <PasswordField layoutX="111.0" layoutY="234.0" style="-fx-background-radius: 8;" />
-      <Button layoutX="123.0" layoutY="312.0" mnemonicParsing="false" style="-fx-background-color: #2979ff; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Se Connecter" />
-      <Hyperlink layoutX="119.0" layoutY="344.0" text="Vous n'avez pas de compte ? S'inscrire" />
+      <StackPane layoutX="107.0" layoutY="107.0" prefHeight="150.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <AnchorPane maxHeight="400.0" maxWidth="350.0" prefHeight="400.0" prefWidth="350.0" style="-fx-background-color: white; -fx-background-radius: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 20, 0.2, 0, 4);">
+               <children>
+                  <Label alignment="CENTER" layoutX="99.0" layoutY="29.0" prefHeight="38.0" prefWidth="141.0" style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #1a1a1a;" text="Connexion" AnchorPane.leftAnchor="99.0" AnchorPane.rightAnchor="100.19999999999999" AnchorPane.topAnchor="29.0" />
+                  <TextField layoutX="95.0" layoutY="94.0" prefHeight="40.0" prefWidth="260.0" promptText="Nom d'utilisateur" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #d0d7de; -fx-padding: 0 10 0 10;" AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="100.0" />
+                  <PasswordField layoutX="91.0" layoutY="206.0" prefHeight="40.0" prefWidth="260.0" promptText="Mot de passe" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #d0d7de; -fx-padding: 0 10 0 10;" AnchorPane.leftAnchor="40.0" AnchorPane.topAnchor="160.0" />
+                  <Button layoutX="26.0" layoutY="263.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="260.0" style="-fx-background-color: #2979ff; -fx-text-fill: white; -fx-background-radius: 12; -fx-font-size: 14px; -fx-font-weight: bold;" text="Se Connecter" AnchorPane.leftAnchor="40.0" AnchorPane.topAnchor="230.0" />
+                  <Hyperlink alignment="CENTER" layoutX="64.0" layoutY="300.0" style="-fx-text-fill: #2979ff; -fx-font-size: 12px;" text="Vous n’avez pas de compte ? S’inscrire" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="295.0" />
+               </children>
+            </AnchorPane>
+         </children>
+      </StackPane>
    </children>
 </AnchorPane>
