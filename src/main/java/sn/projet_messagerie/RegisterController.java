@@ -6,6 +6,8 @@ import javafx.scene.control.Hyperlink;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 
+import java.awt.event.ActionEvent;
+
 public class RegisterController {
     @FXML
     private PasswordField id_confirme;
@@ -24,5 +26,10 @@ public class RegisterController {
 
     @FXML
     private TextField id_nom;
+
+    @FXML
+    void lien_vers_connexion(ActionEvent event) {
+
+    }
 
 }

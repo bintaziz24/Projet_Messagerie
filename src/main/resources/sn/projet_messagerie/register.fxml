@@ -6,30 +6,36 @@
 <?import javafx.scene.control.PasswordField?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" style="-fx-effect: ropshadow(gaussian, rgba(0,0,0,0.15), 20, 0.2, 0, 4);;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+
+<StackPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sn.projet_messagerie.RegisterController">
    <children>
-      <StackPane layoutX="204.0" layoutY="106.0" prefHeight="387.0" prefWidth="270.0" AnchorPane.bottomAnchor="106.66666666666669" AnchorPane.leftAnchor="204.0" AnchorPane.rightAnchor="326.0" AnchorPane.topAnchor="106.0">
+      <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="580.0" prefWidth="400.0" style="-fx-background-color: linear-gradient(to bottom, #e3f2fd, #ffffff);">
          <children>
-            <AnchorPane prefHeight="480.0" prefWidth="340.0" style="-fx-background-color: white;" StackPane.alignment="CENTER">
+            <AnchorPane layoutX="10.0" layoutY="10.0" prefHeight="460.0" prefWidth="349.0" style="-fx-background-color: white; -fx-background-radius: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 20, 0.2, 0, 4);" AnchorPane.bottomAnchor="60.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="60.0">
                <children>
-                  <Label layoutX="81.0" layoutY="31.0" text="Inscription">
+                  <Label layoutX="81.0" layoutY="31.0" text="Inscription" AnchorPane.topAnchor="30.0">
                      <font>
                         <Font size="23.0" />
                      </font>
                   </Label>
-                  <TextField fx:id="id_nom" layoutX="31.0" layoutY="76.0" prefHeight="40.0" prefWidth="260.0" promptText="Nom d'utilisateur" />
-                  <TextField fx:id="id_email" layoutX="31.0" layoutY="119.0" prefHeight="40.0" prefWidth="260.0" promptText="Adress Email" />
-                  <PasswordField fx:id="id_mot_de_passe" layoutX="34.0" layoutY="168.0" prefHeight="40.0" prefWidth="260.0" promptText="Mot de passe" />
-                  <Label layoutX="41.0" layoutY="219.0" text="min 8 caractere" />
-                  <PasswordField fx:id="id_confirme" layoutX="34.0" layoutY="237.0" prefHeight="40.0" prefWidth="260.0" promptText="Confrmer mot de passe" />
-                  <Button fx:id="id_inscrire" layoutX="34.0" layoutY="293.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="240.0" text="S'inscrire" />
-                  <Hyperlink alignment="CENTER" layoutX="27.0" layoutY="348.0" style="-fx-text-fill: #2979ff;;" text="Vous avez déjà un compte ? Se connecter" />
+                  <TextField fx:id="id_nom1" layoutX="31.0" layoutY="76.0" prefHeight="40.0" prefWidth="260.0" promptText="Nom d'utilisateur" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #d0d7de;; -fx-padding: 0 10 0 10;; -fx-focus-color: #2979ff;; -fx-faint-focus-color: transparent;;" AnchorPane.topAnchor="95.0" />
+                  <TextField fx:id="id_email1" layoutX="31.0" layoutY="119.0" prefHeight="40.0" prefWidth="260.0" promptText="Adress Email" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #d0d7de;; -fx-padding: 0 10 0 10;; -fx-focus-color: #2979ff;; -fx-faint-focus-color: transparent;;" AnchorPane.topAnchor="155.0" />
+                  <PasswordField fx:id="id_mot_de_passe1" layoutX="34.0" layoutY="168.0" prefHeight="40.0" prefWidth="260.0" promptText="Mot de passe" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #d0d7de;; -fx-padding: 0 10 0 10;; -fx-focus-color: #2979ff;; -fx-faint-focus-color: transparent;;" AnchorPane.topAnchor="215.0" />
+                  <PasswordField fx:id="id_confirme1" layoutX="34.0" layoutY="237.0" prefHeight="40.0" prefWidth="40.0" promptText="Confrmer mot de passe" style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #d0d7de;; -fx-padding: 0 10 0 10;; -fx-focus-color: #2979ff;; -fx-faint-focus-colo: transparent;;" AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0" AnchorPane.topAnchor="275.0" />
+                  <Button fx:id="id_inscrire1" layoutX="34.0" layoutY="293.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="240.0" style="-fx-background-color: #2979ff; -fx-text-fill: white; -fx-background-radius: 12; -fx-font-size: 14px;; -fx-font-weight: bold;;" text="S'inscrire" AnchorPane.topAnchor="335.0" />
+                  <HBox layoutX="41.0" layoutY="394.0" prefHeight="27.0" prefWidth="251.0">
+                     <children>
+                        <Label text="Vous avez déja un compte" />
+                        <Hyperlink onAction="#lien_vers_connexion" style="-fx-text-fill: #1a73e8;; -fx-underline: true;;" text="Se connecter" />
+                     </children>
+                  </HBox>
                </children>
             </AnchorPane>
          </children>
-      </StackPane>
+      </AnchorPane>
    </children>
-</AnchorPane>
+</StackPane>
